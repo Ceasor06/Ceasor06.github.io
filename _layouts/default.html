@@ -1,14 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FKW5D9V90P"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-FKW5D9V90P');
+  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>{{ page.title }} | {{ site.title }}</title>
   <!-- Main Styles -->
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/page-transitions.css' | relative_url }}">
   <!-- Animated SVG Styles -->
   <link rel="stylesheet" href="{{ '/assets/css/work-in-progress-styles.css' | relative_url }}">
-  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body class="light-theme">
   
@@ -21,13 +31,48 @@
   <div class="header-right">
     <!-- desktop nav (always visible ≥768px) -->
     <ul class="header-links desktop-nav">
+      <li><a href="{{ '/research/' | relative_url }}">Research Portfolio</a></li>
       <li><a href="https://github.com/Ceasor06" target="_blank">Github</a></li>
       <li><a href="#footer-contact">Contact</a></li>
       <li><a href="https://drive.google.com/file/d/13z8aJnD_RZw8bN9pto1MJ3pWs2Xf5tok/view?usp=sharing">Resume</a></li>
     </ul>
   
     <!-- theme toggle is always visible -->
-    <button class="theme-toggle" id="theme-toggle">☀︎</button>
+    <button class="theme-toggle" id="theme-toggle"
+        type="button" aria-label="Toggle theme">
+
+      <svg class="theme-icon" viewBox="0 0 24 24"
+          aria-hidden="true">
+
+        <defs>
+          <mask id="theme-mask">
+            <rect width="24" height="24" fill="white"/>
+            <circle class="moon-cutout"
+                    cx="12" cy="12" r="7.5"
+                    fill="black"/>
+          </mask>
+        </defs>
+
+        <circle class="sun-moon"
+                cx="12" cy="12" r="8"
+                fill="currentColor"
+                mask="url(#theme-mask)"/>
+
+        <g class="sun-rays"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round">
+
+          <path d="M12 1v2 M12 21v2
+                  M1 12h2 M21 12h2
+                  M4.22 4.22l1.42 1.42
+                  M18.36 18.36l1.42 1.42
+                  M4.22 19.78l1.42-1.42
+                  M18.36 5.64l1.42-1.42"/>
+
+        </g>
+      </svg>
+    </button>
   
     <!-- mobile menu toggle (only <768px) -->
     <button id="mobile-menu-btn" class="mobile-menu-btn">☰</button>
@@ -35,6 +80,7 @@
     <!-- slide-in mobile nav -->
     <nav id="mobile-nav" class="mobile-nav">
       <ul class="header-links">
+        <li><a href="{{ '/research/' | relative_url }}">Research</a></li>
         <li><a href="https://github.com/Ceasor06" target="_blank">Github</a></li>
         <li><a href="#footer-contact">Contact</a></li>
         <li><a href="https://drive.google.com/file/d/13z8aJnD_RZw8bN9pto1MJ3pWs2Xf5tok/view?usp=sharing">Resume</a></li>
@@ -49,44 +95,59 @@
 <main>
   {{ content }}
 </main>
-<footer id="footer-contact">
-  <div class="footer-contact">
-    <div class="footer-contact__inner">
-      <h2>Let’s Connect!</h2>
-      <p class="footer-contact__message">
-        If you have any queries, please feel free to reach out via email and I’ll be delighted to connect with you.
-      </p>
-      <a href="mailto:rishu4321@gmail.com" class="reach-out-btn">Reach Out</a>
+<footer id="footer-contact" class="minimal-footer">
 
-      <!-- Divider with your name + right‑column links -->
-      <div class="footer-bar-wrapper">
-        <hr class="footer-bar">
+  <div class="minimal-footer-inner">
 
-        <div class="footer-bar-content">
-          <!-- LEFT: your name & copyright -->
-          <div class="footer-bar-left">
-            <div class="footer-bar-label">Atharv Arya</div>
-            <div class="footer-bar-label">&copy; 2025 Atharv Arya. All rights reserved.</div>
-          </div>
+    <h2>Let's connect.</h2>
 
-          <!-- RIGHT: GitHub & Resume -->
-          <div class="footer-bar-right">
-            <a href="https://github.com/Ceasor06"
-              target="_blank" rel="noopener noreferrer"
-              class="footer-bar-link">
-              GitHub
-            </a>
-            <a href="https://drive.google.com/file/d/13z8aJnD_RZw8bN9pto1MJ3pWs2Xf5tok/view?usp=sharing"
-              target="_blank" rel="noopener noreferrer"
-              class="footer-bar-link">
-              Resume
-            </a>
-          </div>
-        </div>
-      </div>
+    <p class="minimal-footer-description">
+      Open to opportunities, collaborations and conversations.
+    </p>
+
+    <div class="footer-socials">
+
+      <a href="mailto:rishu4321@gmail.com"
+         title="Email" aria-label="Email">
+        <i class="fa-regular fa-envelope"></i>
+      </a>
+
+      <a href="https://github.com/Ceasor06"
+         target="_blank" rel="noopener noreferrer"
+         title="GitHub" aria-label="GitHub">
+        <i class="fa-brands fa-github"></i>
+      </a>
+
+      <a href="https://www.linkedin.com/in/atharv-arya-322663149/"
+         target="_blank" rel="noopener noreferrer"
+         title="LinkedIn" aria-label="LinkedIn">
+        <i class="fa-brands fa-linkedin"></i>
+      </a>
+
+      <a href="https://drive.google.com/file/d/13z8aJnD_RZw8bN9pto1MJ3pWs2Xf5tok/view?usp=sharing"
+         target="_blank" rel="noopener noreferrer"
+         title="Resume" aria-label="Resume">
+        <i class="fa-regular fa-file-pdf"></i>
+      </a>
+
     </div>
-</footer>
 
+    <div class="minimal-footer-bottom">
+
+      <span>
+        &copy; {{ site.time | date: "%Y" }} Atharv Arya
+      </span>
+
+      <button type="button" class="back-to-top"
+              onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+        Back to top &uarr;
+      </button>
+
+    </div>
+
+  </div>
+
+</footer>
 
 
 <script src="{{ '/assets/js/script.js' | relative_url }}"></script>

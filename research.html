@@ -1,0 +1,561 @@
+---
+layout: null
+permalink: /research/
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FKW5D9V90P"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-FKW5D9V90P');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Atharv Arya — independent research in language model development, training, and evaluation.">
+<title>Atharv Arya — Research</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="stylesheet" href="{{ '/assets/css/page-transitions.css' | relative_url }}">
+<style>
+:root{
+  --bg:#ffffff;
+  --fg:#111111;
+  --muted:#666666;
+  --rule:#dddddd;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--fg);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+a{
+  color:inherit;
+  text-decoration:underline;
+  text-decoration-thickness:1px;
+  text-underline-offset:4px;
+}
+a:hover{ text-decoration-thickness:2px; }
+::selection{ background:#111; color:#fff; }
+.wrap{ max-width:900px; margin:0 auto; padding:0 30px; }
+.top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:16px;
+  padding:26px 0 18px;
+  border-bottom:1px solid var(--rule);
+}
+.brand{
+  text-decoration:none;
+  font-size:20px;
+  font-weight:800;
+  letter-spacing:-0.05em;
+}
+.nav{ display:flex; flex-wrap:wrap; gap:18px; font-size:13px; }
+.nav a{ text-decoration:none; }
+.nav a:hover{ text-decoration:underline; }
+.hero{
+  padding:48px 0 28px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+}
+.hero-photo{
+  width:320px;
+  max-width:100%;
+  height:auto;
+  margin:0 auto 16px;
+  opacity:0;
+  transform:translateY(10px);
+  animation:fadeUp .8s ease forwards;
+}
+
+.hero-photo img{
+  width:100%;
+  height:auto;
+  display:block;
+}
+.note{
+  margin:0 0 8px;
+  color:var(--muted);
+  font: italic 14px Georgia, serif;
+}
+.doodle{ width:72px; height:64px; margin:0 auto 8px; display:block; }
+.eyebrow{
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size:12px;
+  color:var(--muted);
+  letter-spacing:.02em;
+  margin:10px 0 10px;
+}
+.hero-name{
+  margin:0 0 25px;     /* change the spacing between name and intro*/
+  font-size:clamp(44px,8vw,72px);
+  line-height:1;
+  letter-spacing:-0.075em;
+  font-weight:800;
+  opacity:0;
+  transform:translateY(10px);
+  animation:fadeUp .8s ease forwards;
+  animation-delay:.08s;
+}
+.squiggle{
+  width:130px;
+  height:14px;
+  margin:0 auto 18px;
+  display:block;
+  opacity:0;
+  animation:fadeUp .8s ease forwards;
+  animation-delay:.16s;
+}
+.hero-copy{
+  max-width:710px;
+  opacity:0;
+  transform:translateY(10px);
+  animation:fadeUp .8s ease forwards;
+  animation-delay:.22s;
+}
+.hero-copy p{ margin:0 0 15px; font-size:17px; } /*space between paragraphs */
+.links{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:10px 16px;
+  margin-top:18px;
+  font-size:14px;
+  font-weight:700;
+}
+section{
+  border-top:1px solid var(--rule);
+  padding:28px 0 32px;
+  scroll-margin-top:24px;
+}
+h2{
+  margin:0 0 16px;
+  font-size:30px;
+  line-height:1.15;
+  letter-spacing:-0.05em;
+  font-weight:800;
+}
+.h2-underline{
+  width:90px;
+  height:10px;
+  display:block;
+  margin:0 0 18px;
+}
+.interests{
+  margin:0;
+  padding-left:22px;
+}
+.interests li{ padding:3px 0; }
+.entry{
+  display:grid;
+  grid-template-columns:92px minmax(0,1fr);
+  gap:18px;
+  margin:18px 0;
+}
+.year,.meta{
+  font-family:ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size:12px;
+  color:var(--muted);
+}
+.year{ padding-top:4px; white-space:nowrap; }
+.entry h3{
+  margin:0 0 4px;
+  font-size:23px;
+  line-height:1.25;
+  letter-spacing:-0.03em;
+}
+.entry p{ margin:6px 0; font-size:16px; }
+.meta{ margin-top:4px; }
+.entrylinks{ display:flex; flex-wrap:wrap; gap:14px; margin-top:8px; font-size:13px; font-weight:700; }
+.label{
+  display:inline-block;
+  margin-left:8px;
+  padding:2px 7px;
+  border:1px solid var(--rule);
+  font-size:11px;
+  font-family:ui-monospace, SFMono-Regular, Consolas, monospace;
+  vertical-align:3px;
+  font-weight:400;
+}
+.small-note{
+  display:flex;
+  align-items:flex-start;
+  gap:14px;
+}
+.small-note svg{ width:50px; height:50px; flex:none; }
+.footer{
+  border-top:1px solid var(--rule);
+  padding:18px 0 34px;
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+  color:var(--muted);
+  font-size:12px;
+}
+.footer a{ color:var(--fg); }
+@keyframes fadeUp{
+  from{ opacity:0; transform:translateY(10px); }
+  to{ opacity:1; transform:translateY(0); }
+}
+@media(max-width:680px){
+  .wrap{ padding:0 20px; }
+  .top{ flex-direction:column; align-items:flex-start; gap:10px; }
+  .hero{ padding-top:34px; }
+  .hero-photo{ width:250px; height:auto; }
+  .hero-copy p{ font-size:16px; margin-bottom: 200px;}
+  .entry{ grid-template-columns:1fr; gap:4px; }
+  .year{ padding-top:0; }
+  h2{ font-size:26px; }
+}
+@media(prefers-reduced-motion:reduce){
+  html{ scroll-behavior:auto; }
+  .hero-photo,.hero-name,.squiggle,.hero-copy{ opacity:1; transform:none; animation:none; }
+}
+.hero-photo{
+  position:relative;
+  overflow:visible;
+}
+
+.portrait-note{
+  position:absolute;
+  top:15px;
+  left:100%;
+  width:145px;
+  transform:rotate(-8deg);
+}
+
+.portrait-note span{
+  font-family:"Comic Sans MS", "Marker Felt", cursive;
+  font-size:23px;
+  white-space:nowrap;
+  color:#111;
+  border-bottom:2px solid currentColor;
+  padding-bottom:3px;
+}
+
+.portrait-note svg{
+  display:block;
+  width:90px;
+  height:60px;
+  margin-left:-28px;
+  margin-top:5px;
+}
+
+@media(max-width:680px){
+  .portrait-note{
+    top:35px;
+    left:82%;
+    width:100px;
+  }
+
+  .portrait-note span{
+    font-size:15px;
+  }
+
+  .portrait-note svg{
+    width:55px;
+    height:40px;
+  }
+}
+.hero-name{
+  opacity:1;
+  transform:none;
+  animation:none;
+}
+
+.typing-cursor{
+  font-weight:300;
+  margin-left:4px;
+  animation:blink 0.7s infinite;
+}
+
+@keyframes blink{
+  0%, 100% { opacity:1; }
+  50% { opacity:0; }
+}
+.links{
+  gap:26px;
+}
+
+.links a{
+  font-size:25px;
+  color:inherit;
+  text-decoration:none;
+  transition:transform .2s ease, opacity .2s ease;
+}
+
+.links a:hover{
+  transform:translateY(-3px);
+  opacity:.65;
+}
+
+.uni-name{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.uni-logo{
+  width:56px;
+  height:56px;
+  object-fit:contain;
+  flex-shrink:0;
+}
+.research-identity {
+  text-align: center;
+  margin-top: 12px;
+  margin-bottom: 28px;
+}
+
+.research-title {
+  font-size: 1.15rem;
+  font-weight: 500;
+  margin: 0 0 8px;
+}
+
+.research-interests {
+  font-size: 0.85rem;
+  font-weight: 400;
+  opacity: 0.65;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.research-availability {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin: 24px 0;
+}
+
+.availability-dot {
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #22c55e;
+  animation: availabilityPulse 2.5s infinite;
+}
+
+@keyframes availabilityPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.3);
+  }
+
+  50% {
+    box-shadow: 0 0 0 5px rgba(34, 197, 94, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .availability-dot {
+    animation: none;
+  }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#top">aa.</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#background">Background</a>
+      <a href="{{ '/' | relative_url }}">Engineering portfolio ↗</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" style="border-top:none;">
+      <figure class="hero-photo">
+        <img src="{{ '/assets/images/research-portrait.png' | relative_url }}" alt="Atharv Arya">
+
+        <div class="portrait-note">
+          <span>that's me!</span>
+
+          <svg viewBox="0 0 100 65" fill="none"
+              stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+            <path d="M90 5 Q80 48 10 38"/>
+            <path d="M22 27 L10 38 L24 49"/>
+          </svg>
+        </div>
+      </figure>
+      <!-- <p class="note">always curious, usually debugging.</p> -->
+      <!-- <svg class="doodle" viewBox="0 0 100 84" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M27 26Q26 19 34 19L65 20Q73 20 73 28L74 48Q74 55 65 56L34 55Q26 54 27 47Z"/><path d="M48 19L47 9M44 8q3-6 7 0q0 4-4 4q-4 0-3-4M40 56l-3 14m24-14 3 14M31 71l12 1m15 0 12-1M27 34l-9 8-4-6m60-2 10-10m-2 3 5 2m-4-2 1-5"/><circle cx="40" cy="34" r="2.4" fill="currentColor"/><circle cx="60" cy="35" r="2.4" fill="currentColor"/><path d="M43 43q7 7 14 0M85 7v10m-5-5h10M9 18l3 5m-7 2 5 1"/></svg> -->
+      <!-- <p class="eyebrow">independent research / machine learning</p> -->
+      <h1 class="hero-name">
+        <span id="typed-name"></span><span class="typing-cursor">|</span>
+      </h1>
+      <!-- <svg class="squiggle" viewBox="0 0 130 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M2 9C10 3 18 3 26 9C34 13 42 13 50 9C58 3 66 3 74 9C82 13 90 13 98 9C106 4 114 4 128 8"/></svg> -->
+      <div class="hero-copy">
+        <p>Hi! I'm an independent researcher interested in <strong>how language models are built, trained, and evaluated.</strong> I completed my M.S. in Engineering Science at the University at Buffalo (SUNY), and my B.Tech. in Electronics and Communication Engineering at VIT.</p>
+        <p>My current work explores <strong>language model pretraining, data curation, training efficiency, and post-training</strong> through hands-on experiments with models built from scratch. I'm especially interested in understanding how design choices affect learning and generalization.</p>
+        <p class="research-availability">
+          <span class="availability-dot"></span>
+          Currently seeking PhD and research opportunities.
+        </p>
+        <div class="links">
+          <!-- Email -->
+          <a href="mailto:atharvarya306@gmail.com" 
+            title="Email" aria-label="Email">
+            <i class="fa-regular fa-envelope"></i>
+          </a>
+
+          <!-- GitHub -->
+          <a href="https://github.com/Ceasor06" 
+            title="GitHub" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+
+          <!-- LinkedIn -->
+          <a href="https://www.linkedin.com/in/atharv-arya-322663149/"
+            title="LinkedIn" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+          <!-- Research CV -->
+          <a href="https://drive.google.com/file/d/1sPEio-MjlR2NWDOhHHad4Y44xCmH0ApH/view?usp=sharing"
+            title="Research CV"
+            aria-label="Research CV"
+            target="_blank"
+            rel="noopener noreferrer">
+            <i class="fa-regular fa-file-pdf"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="research">
+      <h2>Research interests</h2>
+      <!-- <svg class="h2-underline" viewBox="0 0 90 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 6C11 2 20 2 29 6C38 9 47 9 56 6C65 3 74 3 88 6"/></svg> -->
+      <ul class="interests">
+        <li><strong>Foundation models:</strong> Transformer architectures, tokenization, and pretraining.</li>
+        <li><strong>Training dynamics:</strong> Data quality, optimization, scaling, and computational efficiency.</li>
+        <li><strong>Post-training and evaluation:</strong> Supervised fine-tuning, robust evaluation, and generalization.</li>
+      </ul>
+    </section>
+
+    <section id="publications">
+      <h2>Publications &amp; preprints</h2>
+      <article class="entry">
+        <div class="year">2025</div>
+        <div>
+          <h3><a href="https://doi.org/10.36227/techrxiv.176185020.07317211/v1">Unified Cross-Domain Evaluation of Fake News Detectors: From Robustness to Calibration</a></h3>
+          <p><strong>Atharv Arya</strong> and Arjun Kapoor</p>
+          <p class="meta">TechRxiv · Preprint</p>
+          <p>Examines cross-domain generalization of fake news detectors, including classical machine learning and Transformer-based models.</p>
+          <div class="entrylinks"><a href="https://doi.org/10.36227/techrxiv.176185020.07317211/v1">Paper ↗</a></div>
+        </div>
+      </article>
+    </section>
+
+    <section id="work">
+      <h2>Ongoing &amp; selected research</h2>
+      <article class="entry">
+        <div class="year">2026–now</div>
+        <div>
+          <h3>EduMiniLM <span class="label">independent</span></h3>
+          <p>A series of decoder-only Transformer language models built from scratch, scaling from <strong>6.83M to 531.85M parameters</strong>. The latest model was pretrained on approximately 10B token positions with a custom BPE tokenizer and a mixture of FineWeb-Edu, DCLM, and Cosmopedia v2.</p>
+          <p>My experiments investigate data scheduling, reproducibility, benchmark contamination, tokenizer-independent evaluation, and instruction fine-tuning.</p>
+          <p class="meta">Pretraining · SFT · Evaluation</p>
+        </div>
+      </article>
+      <article class="entry">
+        <div class="year">2023</div>
+        <div>
+          <h3>Interest-rate forecasting</h3>
+          <p>Research project at the National University of Singapore, supervised by Dr. Tan Wee Kek. Investigated ARIMA forecasting of U.S. Federal Reserve interest rates, with stationarity testing and out-of-sample evaluation.</p>
+          <p class="meta">Time series · Statistical learning</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="background">
+      <h2>Academic background</h2>
+      <article class="entry">
+        <div class="year">2023–25</div>
+        <div>
+          <h3 class="uni-name">
+            <img class="uni-logo"
+                src="{{ '/assets/images/UB.png' | relative_url }}"
+                alt="">
+            University at Buffalo, SUNY
+          </h3>
+          <p>M.S. in Engineering Science</p>
+          <p class="meta">Machine learning, deep learning, reinforcement learning, computer vision</p>
+        </div>
+      </article>
+      <article class="entry">
+        <div class="year">2019–23</div>
+        <div>
+          <h3 class="uni-name">
+            <img class="uni-logo"
+                src="{{ '/assets/images/VIT.png' | relative_url }}"
+                alt="">
+            Vellore Institute of Technology
+          </h3>
+          <p>B.Tech. in Electronics &amp; Communication Engineering</p>
+          <p class="meta">Neural Networks</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>A little beyond research</h2>
+      <div class="small-note">
+        <svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 44L13 32 39 6l10 10-26 26-13 2zm3-12 10 10M34 11l10 10M11 43l5-1-4-4M7 49q12-4 22 0t20-2M7 10l6 2m-1-7-2 10"/></svg>
+        <p>I also enjoy sketching. Feel free to <a href="mailto:atharvarya306@gmail.com">get in touch</a> if you'd like to discuss research, experiments, or potential collaborations.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© Atharv Arya</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</div>
+
+
+<script>
+  const nameText = "Atharv Arya.";
+  const typedName = document.getElementById("typed-name");
+  const cursor = document.querySelector(".typing-cursor");
+  let i = 0;
+
+  function typeName() {
+    if (i < nameText.length) {
+      typedName.textContent += nameText.charAt(i);
+      i++;
+      setTimeout(typeName, 100);
+    } else {
+      setTimeout(() => {
+        cursor.style.visibility = "hidden";
+      }, 800);
+    }
+  }
+
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    typedName.textContent = nameText;
+    cursor.style.display = "none";
+  } else {
+    setTimeout(typeName, 500);
+  }
+</script>
+</body>
+</html>
